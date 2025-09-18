@@ -1,2 +1,3 @@
 # cabinetplus
 Projet de gestion d'un cabinet d'avocat
+Ce projet consiste a creer une application de gestion dun cabinet d'avocat...
